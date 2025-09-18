@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/743186275848211804/6537b27e3eb04b10ab0e88e5b5563914/artifacts
+end_time: 1758199323653
+entry_point_name: ''
+experiment_id: '743186275848211804'
+lifecycle_stage: active
+run_id: 6537b27e3eb04b10ab0e88e5b5563914
+run_name: abundant-penguin-649
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758199194112
+status: 3
+tags: []
+user_id: HP

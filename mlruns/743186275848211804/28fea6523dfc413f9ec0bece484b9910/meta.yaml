@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/743186275848211804/28fea6523dfc413f9ec0bece484b9910/artifacts
+end_time: 1758200109612
+entry_point_name: ''
+experiment_id: '743186275848211804'
+lifecycle_stage: active
+run_id: 28fea6523dfc413f9ec0bece484b9910
+run_name: popular-foal-304
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758200011442
+status: 3
+tags: []
+user_id: HP

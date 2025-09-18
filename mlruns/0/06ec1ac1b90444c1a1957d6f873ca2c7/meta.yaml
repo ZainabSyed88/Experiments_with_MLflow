@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/06ec1ac1b90444c1a1957d6f873ca2c7/artifacts
+end_time: 1758193583524
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 06ec1ac1b90444c1a1957d6f873ca2c7
+run_name: bold-gnat-111
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758193583243
+status: 3
+tags: []
+user_id: HP

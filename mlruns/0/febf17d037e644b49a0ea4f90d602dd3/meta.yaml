@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/febf17d037e644b49a0ea4f90d602dd3/artifacts
+end_time: 1758197157229
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: febf17d037e644b49a0ea4f90d602dd3
+run_name: fun-hog-297
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758197155665
+status: 3
+tags: []
+user_id: HP

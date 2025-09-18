@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/743186275848211804/dcd8de6c429049519d824c80c3bfb54e/artifacts
+end_time: 1758199099673
+entry_point_name: ''
+experiment_id: '743186275848211804'
+lifecycle_stage: active
+run_id: dcd8de6c429049519d824c80c3bfb54e
+run_name: zealous-crane-436
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758198884770
+status: 3
+tags: []
+user_id: HP

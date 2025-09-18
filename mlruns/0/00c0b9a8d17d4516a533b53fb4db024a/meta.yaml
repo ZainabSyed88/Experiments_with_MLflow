@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/00c0b9a8d17d4516a533b53fb4db024a/artifacts
+end_time: 1758190627780
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 00c0b9a8d17d4516a533b53fb4db024a
+run_name: blushing-sheep-338
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758190627405
+status: 3
+tags: []
+user_id: HP

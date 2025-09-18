@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/33181b3309744d3ab0f4e3beb01f7a06/artifacts
+end_time: 1758194847192
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 33181b3309744d3ab0f4e3beb01f7a06
+run_name: colorful-rat-479
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758194845830
+status: 3
+tags: []
+user_id: HP
